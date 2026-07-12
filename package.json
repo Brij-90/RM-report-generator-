@@ -1,0 +1,15 @@
+{
+  "name": "rm-document-generator",
+  "version": "1.0.0",
+  "description": "ICICI Bank RM Document Generator - static frontend + AI proxy backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
